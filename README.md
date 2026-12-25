@@ -64,6 +64,7 @@ You'll find my projects here on this page below.
 
 - Multi engine antivirus/file scanner
 - ChromElevatorExtracter
+- PayloadEnhancer
 
 *More projects coming.*
 
